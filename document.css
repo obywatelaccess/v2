@@ -1,0 +1,32 @@
+.container {
+  margin-top: 85px;
+}
+
+.box_image_grid {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.box_image {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.action_box_connected {
+  box-shadow: var(--shadow);
+  margin-bottom: 150px;
+}
+
+.action_image {
+  width: 30px;
+  margin: auto 0;
+}
+
+.action_box {
+  grid-template-columns: 12% 73% 15%;
+  box-shadow: none;
+  margin-top: 0;
+}
